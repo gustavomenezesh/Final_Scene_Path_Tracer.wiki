@@ -39,6 +39,7 @@ O modelo utilizado para gerar a cena foi importado do site: https://free3d.com/ 
 Figura 3 - Modelo Utilizado para a cena.
 
 O número de primitivas da cena foi:
+
 ![](https://uploaddeimagens.com.br/images/002/577/707/original/primitives.png?1586327933)
 
 Figura 4 - Número de primitivas
