@@ -38,7 +38,26 @@ O modelo utilizado para gerar a cena foi importado do site: https://free3d.com/ 
 
 Figura 3 - Modelo Utilizado para a cena.
 
+O número de primitivas da cena foi:
+![](https://uploaddeimagens.com.br/images/002/577/707/original/primitives.png?1586327933)
+
+Figura 4 - Número de primitivas
+
 ### 3. Resultado Final
 
+Primeiro foi realizado um teste com 1000 amostras por pixel, e a imagem foi renderizada em 30 minutos.
+
+![](https://uploaddeimagens.com.br/images/002/577/704/original/Cena1k.jpeg?1586327460)
+
+Figura 5 - Cena com 1k de amostras
+
+E por último foi renderizado com 10000 amostras por pixels e a cena foi renderizada após 25 horas.
+
 ![](https://uploaddeimagens.com.br/images/002/577/703/original/CenaFinal.jpeg?1586327216)
+
+Figura 6 - Cena com 10k de amostras
+
+### 4. Conclusão
+
+Tivemos alguns problemas com o tempo de renderização, pois com o aumento de 10 vezes no número de amostras aumentou absurdamente o tempo gasto. E também com os objetos da cena, onde parte de alguns objetos aparenta possuir textura(mas não tem). Desconfia-se que a demora seja algo de errado na implementação da BVH e a aparência dos objetos seja algum problema na importação. Contudo a experiência vivida durante a disciplina foi muito interessante, participar de todas as etapas da criação de um Path tracer e a partir disso gerar uma boa imagem final que recompense o esforço de toda a disciplina. 
 
